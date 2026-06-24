@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hero-cli"
+version = "0.1.0"
+description = "A simple hero CLI"
+authors = [{ name = "Mustapha Barki", email = "devops26@icloud.com" }]
+scripts = { hero = "hero:main" }

@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""
+Hero CLI – a simple command-line toolkit.
+"""
+import argparse
+import sys
+
+def main():
+    parser = argparse.ArgumentParser(description="Hero CLI – your sidekick")
+    parser.add_argument("--greet", "-g", help="Greet someone", default="World")
+    parser.add_argument("--version", "-v", action="store_true", help="Show version")
+    args = parser.parse_args()
+
+    if args.version:
+        print("hero-cli version 0.1.0")
+        sys.exit(0)
+
+    print(f"Hello, {args.greet}! 🦸")
+
+if __name__ == "__main__":
+    main()
